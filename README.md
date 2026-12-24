@@ -1,54 +1,75 @@
-# Hi 👋, I'm Farah Ben Harb
+<h1 align="center">Farah Ben Harb</h1>
 
----
+<p align="center">
+  <strong>Cloud &amp; DevSecOps Engineer | MLOps &amp; AI Platform | Kubernetes &amp; Automation</strong>
+</p>
 
-☁️ **Cloud, DevOps & MLOps engineering student** | ESPRIT (Tunisia) <br>
+<p align="center">
+  I build cloud platforms that test, deploy and monitor applications and ML models.
+</p>
 
-### About me
+<p align="center">
+  <a href="https://www.linkedin.com/in/farah-ben-harb-b26845313/"><img src="https://img.shields.io/badge/LinkedIn-0969DA" alt="LinkedIn"></a>
+  <a href="https://farah-me.vercel.app/en"><img src="https://img.shields.io/badge/Portfolio-0B7268" alt="Portfolio"></a>
+  <a href="https://github.com/farah-ben-harb"><img src="https://img.shields.io/badge/GitHub-39465B?logo=github&amp;logoColor=white" alt="GitHub"></a>
+  <a href="mailto:benharbfarah85@gmail.com"><img src="https://img.shields.io/badge/Email-5C4B9D?logo=gmail&amp;logoColor=white" alt="Email"></a>
+</p>
 
-I build and document cloud infrastructure and delivery workflows. My public projects focus on infrastructure as code, Kubernetes and GitOps, CI security checks, and observability. Each project below links to the implementation and its current limitations.
+<p align="center">
+  French (C1) · English (C1)
+</p>
 
----
+## About Me
 
-### 🚀 Featured projects
+I'm a final-year computer engineering student at **ESPRIT**, specializing in IT Architecture & Cloud Computing.  
+At **Devoteam**, I automated Azure infrastructure and K3s deployments, monitored workloads with Dynatrace and built an MCP integration for Claude Desktop.  
+I'm interested in platform engineering and SRE, especially how teams can automate releases, catch failures early and recover safely.
 
-- **[FootballMatch AI Platform](https://github.com/farah-ben-harb/footballmatch-ai-platform-mlops)** — A CPU-based football-video analysis service with OpenCV, YOLO11n, FastAPI, MLflow tracking, automated tests, Docker Compose, Helm, Prometheus metrics, and an Argo CD manifest. Jobs are stored in one API process.
-- **DevoRecruiter platform** — The [application monorepo](https://github.com/farah-ben-harb/devorecruiter) and [GitOps repository](https://github.com/farah-ben-harb/devorecruiter-gitops) cover Angular, NestJS, FastAPI, Terraform, Kubernetes, Argo CD, n8n automation, Dynatrace assets, and a guarded infrastructure MCP server.
-- **[DevSecOps Incident Platform](https://github.com/farah-ben-harb/devsecops-incident-platform)** — A FastAPI/PostgreSQL incident API with tests and a Jenkins pipeline defining secret, dependency, and container scans plus image delivery to GHCR.
-- **[GitOps Delivery Platform](https://github.com/farah-ben-harb/gitops-delivery-platform)** — The incident API's Kubernetes manifests, Kustomize overlay, Argo CD configuration, ServiceMonitor, and Grafana dashboard.
-- **Private cloud on OpenStack** — [Heat infrastructure](https://github.com/farah-ben-harb/openstack-heat-infrastructure), [Ansible Kubernetes automation](https://github.com/farah-ben-harb/k8s-cluster-automation), [Alif application manifests](https://github.com/farah-ben-harb/Alif.tn-App-k8s), and a [Prometheus-based anomaly detection service](https://github.com/farah-ben-harb/kubernetes-anomaly-detection-openstack). These repositories cover infrastructure definitions, cluster bootstrap, workloads, and observability.
-- **[Mini CRM Intelligence](https://github.com/farah-ben-harb/crm-intelligence-mlops)** — An educational MLOps lab with FastAPI, MLflow, GitHub Actions, GHCR, Terraform, Ansible, and Docker Compose. Its model classifies synthetic CRM profiles.
-- **[Flask Azure DevOps Pipeline](https://github.com/farah-ben-harb/flask-azure-devops-pipeline)** — A Flask service with tests, Docker packaging, Azure Terraform configuration, GitHub Actions, and Prometheus/Grafana monitoring.
+## Featured Projects
 
----
+### [DevoRecruiter](https://github.com/farah-ben-harb/devorecruiter) · [GitOps](https://github.com/farah-ben-harb/devorecruiter-gitops)
 
-### 🛠️ Tech stack & tools
+Recruiters can search documents through an AI assistant. GitHub Actions requires security checks to pass before publishing service images. Helm and Argo CD deliver services to K3s on Azure, monitored with Dynatrace.  
+The [Terraform configuration](https://github.com/farah-ben-harb/devorecruiter/tree/codex/publish-terraform-infra/infrastructure/terraform) defines the Azure host. The [MCP server](https://github.com/farah-ben-harb/devorecruiter-gitops/tree/codex/publish-mcp-infra/tools/mcp-infra) lets operators inspect cluster state and requires confirmation for sensitive changes.
 
-**Cloud & infrastructure**<br>
-<img src="https://skillicons.dev/icons?i=azure,terraform,ansible" alt="Azure, Terraform, Ansible" height="40" /><br>
-Azure · OpenStack (Heat, Nova, Neutron, Cinder) · cloud-init · Terraform · Ansible
+### [Mini CRM Intelligence](https://github.com/farah-ben-harb/crm-intelligence-mlops)
 
-**Containers & GitOps**<br>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,helm" alt="Docker, Kubernetes, Helm" height="40" /><br>
-Docker · Docker Compose · Kubernetes · K3s · kubeadm · containerd · Calico · MetalLB · Helm · Kustomize · Argo CD · kind
+A FastAPI service that classifies synthetic technical profiles. Kubeflow Pipelines on K3s checks model quality before registration in MLflow. GitHub Actions runs tests and security scans.  
+The AWS release path uses Terraform, versioned S3 artifacts and a [verified EC2 canary](https://github.com/farah-ben-harb/crm-intelligence-mlops/blob/main/docs/DEMO.md). Production promotion requires approval.
 
-**CI/CD & security**<br>
-<img src="https://skillicons.dev/icons?i=github,jenkins" alt="GitHub, Jenkins" height="40" /><br>
-GitHub Actions · Jenkins · GHCR · Gitleaks · Trivy · Semgrep · Bandit · pip-audit · pytest · Ruff
+### [FootballMatch AI Platform](https://github.com/farah-ben-harb/footballmatch-ai-platform-mlops)
 
-**Observability**<br>
-<img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Prometheus, Grafana" height="40" /><br>
-Prometheus · Grafana · Alertmanager · ServiceMonitor · Dynatrace (internship)
+A CPU-based video analysis service that detects players and balls with YOLO11n and tracks them with ByteTrack. FastAPI manages jobs, MLflow records runs and an optional local RAG assistant answers questions about match summaries.  
+I validated the Dockerized service on K3s and monitored inference latency and video jobs with Prometheus and Grafana.
 
-**Programming, data & ML**<br>
-<img src="https://skillicons.dev/icons?i=python,bash,git,linux" alt="Python, Bash, Git, Linux" height="40" /><br>
-Python · Bash · Git · Linux · Java · TypeScript · FastAPI · Flask · PostgreSQL · SQLAlchemy · MySQL · Jupyter · pandas · NumPy · scikit-learn · MLflow · OpenCV · YOLO11n (Ultralytics) · FFmpeg · XGBoost · CatBoost
+### LocalVibeCoding AI
 
-*Optional stages configured in the Jenkins pipeline: OWASP Dependency-Check and SonarQube.*
+My local LLMOps platform runs Qwen models on two NVIDIA GPUs for AI-assisted development. The platform connects Claude Code to tools through MCP, with a focus on access controls and observability.
 
----
+### [DevSecOps Incident Platform](https://github.com/farah-ben-harb/devsecops-incident-platform) · [GitOps Delivery Platform](https://github.com/farah-ben-harb/gitops-delivery-platform)
 
-### Connect with me
+A FastAPI and PostgreSQL incident tracker. Jenkins scans for secrets and vulnerabilities before an optional release. Argo CD syncs Kubernetes manifests, while Prometheus and Grafana track API health.
 
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/farah-ben-harb-b26845313/)<br>
-[Portfolio](https://farah-me.vercel.app) · [Email](mailto:benharbfarah85@gmail.com) · [Repositories](https://github.com/farah-ben-harb?tab=repositories)
+### [Private Cloud on OpenStack](https://github.com/farah-ben-harb/openstack-heat-infrastructure)
+
+The lab uses Heat for networking and block storage, [Ansible playbooks](https://github.com/farah-ben-harb/k8s-cluster-automation) for Kubernetes and monitoring, and [Alif workload manifests](https://github.com/farah-ben-harb/Alif.tn-App-k8s). A separate [anomaly detection API](https://github.com/farah-ben-harb/kubernetes-anomaly-detection-openstack) scores pod metrics from Prometheus.  
+The Heat template and Ansible playbooks passed syntax checks. End-to-end deployment validation is pending.
+
+[Flask Azure DevOps Pipeline](https://github.com/farah-ben-harb/flask-azure-devops-pipeline) · Docker delivery to Azure with Terraform, GitHub Actions and service monitoring.
+
+## Tech Stack
+
+- ![Cloud](https://img.shields.io/badge/Cloud-1570B7?logo=terraform&logoColor=white) **Cloud & Infrastructure** · Azure, AWS, OpenStack, Terraform, Ansible
+- ![Platform](https://img.shields.io/badge/Platform-345BBA?logo=kubernetes&logoColor=white) **Containers & Platform Engineering** · Docker, Kubernetes, K3s, Helm, Kustomize, Argo CD
+- ![Delivery](https://img.shields.io/badge/Delivery-9C4528?logo=githubactions&logoColor=white) **CI/CD & DevSecOps** · GitHub Actions, Jenkins, Gitleaks, Trivy, Semgrep, Bandit
+- ![Reliability](https://img.shields.io/badge/Reliability-A14C12?logo=prometheus&logoColor=white) **Observability & SRE** · Prometheus, Grafana, Alertmanager, Dynatrace
+- ![AI](https://img.shields.io/badge/AI-6A49A6?logo=mlflow&logoColor=white) **MLOps, LLMOps & Agentic AI** · MLflow, Kubeflow Pipelines, scikit-learn, Qwen, Claude Code, MCP, RAG
+- ![Software](https://img.shields.io/badge/Software-176B61?logo=python&logoColor=white) **Software Development** · Python, TypeScript, Java, Bash, FastAPI, Flask, NestJS, Angular, PostgreSQL
+
+## GitHub Activity
+
+[Contribution history](https://github.com/farah-ben-harb?tab=overview) · [Repositories and languages](https://github.com/farah-ben-harb?tab=repositories)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/farah-ben-harb-b26845313/) · [Portfolio](https://farah-me.vercel.app/en) · [GitHub](https://github.com/farah-ben-harb) · [Email](mailto:benharbfarah85@gmail.com)
