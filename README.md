@@ -16,8 +16,7 @@
 </p>
 
 <p align="center">
-  <strong>Open to 6-month final-year internships starting March 2027.</strong><br>
-  Anywhere in France · French (C1) · English (C1)
+  French (C1) · English (C1)
 </p>
 
 ## About Me
