@@ -1,4 +1,4 @@
-# Hi, I'm Farah Ben Harb
+# Hi 👋, I'm Farah Ben Harb
 
 **Cloud & DevSecOps Engineering · Kubernetes · MLOps & AI Platforms**
 
