@@ -13,7 +13,7 @@ I'm a final-year computer engineering student at **ESPRIT**, specializing in IT 
 
 ### Connect with me
 
-[LinkedIn](https://www.linkedin.com/in/farah-ben-harb-b26845313/) · [Portfolio](https://farah-me.vercel.app/en) · [GitHub](https://github.com/farah-ben-harb) · [Email](mailto:benharbfarah85@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/farah-ben-harb-b26845313/) · [Email](mailto:benharbfarah85@gmail.com)
 
 ---
 
