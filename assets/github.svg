@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="154" height="44" viewBox="0 0 154 44" role="img" aria-labelledby="title description">
-<title id="title">GitHub</title>
-<desc id="description">GitHub</desc>
-<linearGradient id="bg" x1="0" x2="1" y1="0" y2="0"><stop offset="0.00" stop-color="#0c1838"/><stop offset="1.00" stop-color="#171d46"/></linearGradient><rect x="1" y="1" width="152" height="42" rx="12" fill="url(#bg)" stroke="#6debf1" stroke-width="1.6"/><g transform="translate(15 11)" fill="none" stroke="#6debf1" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 19v-3Q2 15 2 9Q2 6 4 5L4 1L8 3Q11 2 14 3L18 1V5Q20 6 20 9Q20 15 14 16V21M8 21V19Q3 20 2 16"/></g><text x="88" y="28" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-size="18" font-weight="600" fill="#f2f6ff" text-anchor="middle">GitHub</text>
-</svg>
