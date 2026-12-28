@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="44" viewBox="0 0 154 44" role="img" aria-labelledby="title description">
+<title id="title">Portfolio</title>
+<desc id="description">Portfolio</desc>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="0"><stop offset="0.00" stop-color="#0c1838"/><stop offset="1.00" stop-color="#171d46"/></linearGradient><rect x="1" y="1" width="152" height="42" rx="12" fill="url(#bg)" stroke="#beacff" stroke-width="1.6"/><g transform="translate(15 11)" fill="none" stroke="#beacff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="5" width="21" height="15" rx="3"/><path d="M8 5V2H15V5M1 10Q11 16 22 10M11 12V15"/></g><text x="88" y="28" font-family="Segoe UI,Arial,Helvetica,sans-serif" font-size="18" font-weight="600" fill="#f2f6ff" text-anchor="middle">Portfolio</text>
+</svg>
