@@ -8,7 +8,6 @@ I'm a final-year computer engineering student at **ESPRIT**, specializing in IT 
 - **DevSecOps & SRE** · I build CI pipelines with security checks and monitor services with Dynatrace, Prometheus and Grafana.
 - **AI platforms** · I validate models with Kubeflow, track them in MLflow and run Qwen on two local NVIDIA GPUs.
 
-I'm open to a **six-month internship in France starting March 2027**. I speak French and English at C1 level.
 
 ---
 
