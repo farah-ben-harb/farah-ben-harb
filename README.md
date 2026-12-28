@@ -67,18 +67,51 @@ For this FastAPI incident tracker, Jenkins scans for leaked secrets and vulnerab
 
 [Flask Azure DevOps Pipeline](https://github.com/farah-ben-harb/flask-azure-devops-pipeline) · Docker delivery to Azure with Terraform, GitHub Actions and service monitoring.
 
-## Tech Stack
+<a name="tech-stack"></a>
 
-| Specialty | Tools |
-| :--- | :--- |
-| **Cloud & Infrastructure**<br><img src="assets/stack-cloud.svg" width="150" alt=""> | Azure · AWS · Terraform · Ansible · OpenStack |
-| **Containers & Kubernetes**<br><img src="assets/stack-containers.svg" width="150" alt=""> | Docker · Kubernetes · K3s · Helm |
-| **DevOps, GitOps & CI/CD**<br><img src="assets/stack-delivery.svg" width="150" alt=""> | GitHub Actions · Jenkins · Argo CD · Git |
-| **Security & DevSecOps**<br><img src="assets/stack-security.svg" width="150" alt=""> | Trivy · Gitleaks · Semgrep · Bandit · pip-audit |
-| **Observability & SRE**<br><img src="assets/stack-observability.svg" width="150" alt=""> | Prometheus · Grafana · Dynatrace · Alertmanager |
-| **MLOps & AI Platform**<br><img src="assets/stack-mlops.svg" width="150" alt=""> | MLflow · Kubeflow Pipelines · OpenCV · scikit-learn |
-| **Agentic AI, LLMOps & MCP**<br><img src="assets/stack-agentic.svg" width="150" alt=""> | Claude Code · Qwen · MCP · n8n · Ollama · LangChain |
-| **Programming & Backend**<br><img src="assets/stack-backend.svg" width="150" alt=""> | Python · TypeScript · FastAPI · PostgreSQL · NestJS |
+## 🛠️ Tech Stack & Tools
+
+<h3 align="center">☁️ Cloud &amp; Infrastructure</h3>
+
+<p align="center">
+  <img src="assets/tools/aws.svg" width="44" height="44" alt="AWS" title="AWS">&nbsp;<img src="assets/tools/azure.svg" width="44" height="44" alt="Microsoft Azure" title="Microsoft Azure">&nbsp;<img src="assets/tools/openstack.svg" width="44" height="44" alt="OpenStack" title="OpenStack">&nbsp;<img src="assets/tools/terraform.svg" width="44" height="44" alt="Terraform" title="Terraform">&nbsp;<img src="assets/tools/ansible.svg" width="44" height="44" alt="Ansible" title="Ansible">&nbsp;<img src="assets/tools/linux-tux.svg" width="44" height="44" alt="Linux" title="Linux">
+</p>
+
+<h3 align="center">☸️ Containers &amp; Platform Engineering</h3>
+
+<p align="center">
+  <img src="assets/tools/docker.svg" width="44" height="44" alt="Docker" title="Docker">&nbsp;&nbsp;&nbsp;<img src="assets/tools/kubernetes.svg" width="44" height="44" alt="Kubernetes" title="Kubernetes">&nbsp;&nbsp;&nbsp;<img src="assets/tools/k3s.svg" width="44" height="44" alt="K3s" title="K3s">&nbsp;&nbsp;&nbsp;<img src="assets/tools/helm.svg" width="44" height="44" alt="Helm" title="Helm">&nbsp;&nbsp;&nbsp;<img src="assets/tools/argocd.svg" width="44" height="44" alt="Argo CD" title="Argo CD">&nbsp;&nbsp;&nbsp;<img src="assets/tools/kustomize.svg" width="96" height="44" alt="Kustomize" title="Kustomize">&nbsp;&nbsp;&nbsp;<img src="assets/tools/git.svg" width="44" height="44" alt="Git" title="Git">
+</p>
+
+<h3 align="center">🔄 CI/CD &amp; DevSecOps</h3>
+
+<p align="center">
+  <img src="assets/tools/githubactions.svg" width="44" height="44" alt="GitHub Actions" title="GitHub Actions">&nbsp;&nbsp;&nbsp;<img src="assets/tools/jenkins.svg" width="44" height="44" alt="Jenkins" title="Jenkins">&nbsp;&nbsp;&nbsp;<img src="assets/tools/ghcr.svg" width="65" height="44" alt="GHCR" title="GHCR">&nbsp;&nbsp;&nbsp;<img src="assets/tools/trivy.svg" width="44" height="44" alt="Trivy" title="Trivy">&nbsp;&nbsp;&nbsp;<img src="assets/tools/gitleaks.svg" width="82" height="44" alt="Gitleaks" title="Gitleaks">&nbsp;&nbsp;&nbsp;<img src="assets/tools/semgrep.svg" width="88" height="44" alt="Semgrep" title="Semgrep">&nbsp;&nbsp;&nbsp;<img src="assets/tools/bandit.svg" width="70" height="44" alt="Bandit" title="Bandit">
+</p>
+
+<h3 align="center">📊 Observability &amp; SRE</h3>
+
+<p align="center">
+  <img src="assets/tools/prometheus.svg" width="44" height="44" alt="Prometheus" title="Prometheus">&nbsp;&nbsp;&nbsp;<img src="assets/tools/grafana.svg" width="44" height="44" alt="Grafana" title="Grafana">&nbsp;&nbsp;&nbsp;<img src="assets/tools/dynatrace.svg" width="44" height="44" alt="Dynatrace" title="Dynatrace">&nbsp;&nbsp;&nbsp;<img src="assets/tools/aws-cloudwatch.svg" width="44" height="44" alt="AWS CloudWatch" title="AWS CloudWatch">
+</p>
+
+<h3 align="center">🤖 MLOps &amp; AI Platform</h3>
+
+<p align="center">
+  <img src="assets/tools/python.svg" width="44" height="44" alt="Python" title="Python">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/tools/pytorch.svg" width="44" height="44" alt="PyTorch" title="PyTorch">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/tools/scikitlearn.svg" width="44" height="44" alt="Scikit-learn" title="Scikit-learn">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/tools/mlflow.svg" width="44" height="44" alt="MLflow" title="MLflow">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/tools/kubeflow.svg" width="44" height="44" alt="Kubeflow" title="Kubeflow">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/tools/ollama.svg" width="44" height="44" alt="Ollama" title="Ollama">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/tools/vllm-color.svg" width="44" height="44" alt="vLLM" title="vLLM">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/tools/litellm.svg" width="78" height="44" alt="LiteLLM" title="LiteLLM">
+</p>
+
+<h3 align="center">🧠 Agentic AI &amp; LLMOps</h3>
+
+<p align="center">
+  <img src="assets/tools/claudecode-color.svg" width="44" height="44" alt="Claude Code" title="Claude Code">&nbsp;&nbsp;&nbsp;<img src="assets/tools/modelcontextprotocol.svg" width="44" height="44" alt="MCP" title="MCP">&nbsp;&nbsp;&nbsp;<img src="assets/tools/qwen-color.svg" width="44" height="44" alt="Qwen" title="Qwen">&nbsp;&nbsp;&nbsp;<img src="assets/tools/rag.svg" width="54" height="44" alt="RAG" title="RAG">&nbsp;&nbsp;&nbsp;<img src="assets/tools/sentence-transformers.svg" width="176" height="44" alt="Sentence Transformers" title="Sentence Transformers">&nbsp;&nbsp;&nbsp;<img src="assets/tools/pgvector.svg" width="88" height="44" alt="pgvector" title="pgvector">
+</p>
+
+<h3 align="center">💻 Backend &amp; Software Engineering</h3>
+
+<p align="center">
+  <img src="assets/tools/fastapi.svg" width="44" height="44" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/tools/flask.svg" width="44" height="44" alt="Flask" title="Flask">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/tools/typescript.svg" width="44" height="44" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/tools/angular.svg" width="44" height="44" alt="Angular" title="Angular">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/tools/nestjs.svg" width="44" height="44" alt="NestJS" title="NestJS">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/tools/postgresql.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/tools/bash.svg" width="44" height="44" alt="Bash" title="Bash">
+</p>
 
 ## GitHub Analytics
 
